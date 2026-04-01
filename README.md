@@ -58,6 +58,7 @@ Synthetic commit dataset with fields:
 * Real-time streaming support
 * Dashboard visualization
 
-## Author
+## Contributors
 
 Abhinav Vaidya
+Gauri Joshi
